@@ -1,9 +1,11 @@
 # Dataset
 
-This folder contains information about the dataset used in this project.
+This folder contains the dataset used in the vibration classification project.
 
-Dataset: UCI Accelerometer
+- Dataset name: UCI Accelerometer
+- File: accelerometer (1).csv
+- Number of rows: 153,000
+- Number of features: 4 input features and 1 target column.
+- Source: UCI Machine Learning Repository
 
-Source: UCI Machine Learning Repository
-
-The dataset contains fan vibration measurements.
+The dataset contains vibration measurements collected from a cooling fan with different blade weight configurations and operating speeds.
