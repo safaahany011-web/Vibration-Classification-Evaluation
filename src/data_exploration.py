@@ -21,7 +21,9 @@ import pandas as pd
 import seaborn as sns
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--data", default="accelerometer (1).csv")
+ap.add_argument(
+    "--data",
+    default="accelerometer (1).csv")
 ap.add_argument("--out", default=os.path.join("results", "exploration"))
 args = ap.parse_args()
 
