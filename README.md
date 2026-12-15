@@ -42,3 +42,12 @@ The experiments will use fixed random seeds, documented data-splitting procedure
 ## Limitations
 - The study uses one fan dataset.
 - Speed-wise evaluation does not test generalization to completely new fans.
+
+## Environment
+
+- Python: 3.13.2
+- NumPy: 2.3.5
+- Pandas: 3.1.1
+- Scikit-learn: 1.9.1
+- Matplotlib: 3.10.9
+- Seaborn: 0.13.2
